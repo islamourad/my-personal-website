@@ -58,7 +58,7 @@ header{
   letter-spacing:.5px;
   white-space:nowrap;
 }
-.logo span{color:var(--accent)}
+.logo span:last-child{color:var(--accent)}
 
 nav{
   display:flex;
@@ -146,7 +146,7 @@ body.rtl .languages{margin-left:0;margin-right:8px}
   line-height:1.05;
   margin-bottom:18px;
 }
-.hero h1 span{color:var(--secondary)}
+.hero h1 span:last-child{color:var(--secondary)}
 .specialty{
   color:#52606d;
   font-size:1.15rem;
@@ -387,7 +387,7 @@ footer strong{color:#fff}
 <header>
   <div class="container header-inner">
     <a href="#home" class="logo" onclick="showPage('home')">
-      HAMIMID <span>Mourad</span>
+      <span data-i18n="nameA">HAMIMID</span> <span data-i18n="nameB">Mourad</span>
     </a>
 
     <nav>
@@ -414,7 +414,7 @@ footer strong{color:#fff}
     <div class="container hero-grid">
       <div>
         <div class="eyebrow" data-i18n="eyebrow">UNIVERSITY PROFESSOR &amp; RESEARCHER</div>
-        <h1>HAMIMID <span>Mourad</span></h1>
+        <h1><span data-i18n="nameA">HAMIMID</span> <span data-i18n="nameB">Mourad</span></h1>
         <div class="specialty" data-i18n="specialty">Electrical Engineering · Electromechanics</div>
 
         <p class="hero-intro" data-i18n="heroIntro">
@@ -611,7 +611,7 @@ footer strong{color:#fff}
 <footer>
   <div class="container footer-inner">
     <div>
-      © <span id="year"></span> <strong>HAMIMID Mourad</strong>
+      © <span id="year"></span> <strong data-i18n="fullName">HAMIMID Mourad</strong>
       · <span data-i18n="footerUniversity">University of Bordj Bou Arreridj</span>
     </div>
     <div class="footer-links">
@@ -624,6 +624,9 @@ footer strong{color:#fff}
 <script>
 const translations = {
   en: {
+    nameA:"HAMIMID",
+    nameB:"Mourad",
+    fullName:"HAMIMID Mourad",
     navHome:"Home",
     navAbout:"About",
     navTeaching:"Teaching",
@@ -683,6 +686,9 @@ const translations = {
   },
 
   fr: {
+    nameA:"HAMIMID",
+    nameB:"Mourad",
+    fullName:"HAMIMID Mourad",
     navHome:"Accueil",
     navAbout:"À propos",
     navTeaching:"Enseignement",
@@ -742,6 +748,9 @@ const translations = {
   },
 
   ar: {
+    nameA:"مراد",
+    nameB:"حميميد",
+    fullName:"مراد حميميد",
     navHome:"الرئيسية",
     navAbout:"نبذة عني",
     navTeaching:"التدريس",
